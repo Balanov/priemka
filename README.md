@@ -20,6 +20,18 @@
   </p>
 </div>
 
+**The problem.** Teams ship AI systems that passed a demo and nothing else: the answer looks plausible, the access rules are untested, the latency budget is a guess. Nothing says not accepted before production.
+
+**What you get.**
+
+- Eleven acceptance gates in one pack - quality, safety, access, performance, reproducibility.
+- Fail-closed verdict - a failed blocking gate, or a service that cannot be reached, means not accepted.
+- Runs against a recorded fixture - no model calls, no network, no keys, no account.
+- Signed evidence report and a readiness score, so the decision can be audited later.
+- One command, one exit code - usable as a CI gate as it is.
+- Reproducible - the same fixture gives the same verdict, and the measurements are published.
+
+
 <div align="center">
   <img src="docs/readme/demo.gif" alt="PRIEMKA demo: nine acceptance gates against a recorded RAG session, one latency budget failed, verdict not accepted" width="100%">
   <p><sub>The recorded run of <code>examples/pack-rag.toml</code> against <code>examples/fixture-rag.json</code>. <a href="bench/page_measurements.py">Reproduce it yourself</a> · <a href="bench/results/">raw results</a>.</sub></p>
